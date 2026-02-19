@@ -1,0 +1,162 @@
+[
+  {
+    "type": "LOGIC",
+    "file": "/workspace/tests/test_list_utils.py",
+    "line": 12,
+    "message": "assert 1 == 9\n +  where 1 = find_max([3, 1, 4, 1, 5, 9])",
+    "source": "pytest",
+    "code": ""
+  },
+  {
+    "type": "LOGIC",
+    "file": "/workspace/tests/test_list_utils.py",
+    "line": 22,
+    "message": "assert -5 == -1\n +  where -5 = find_max([-5, -1, -3])",
+    "source": "pytest",
+    "code": ""
+  },
+  {
+    "type": "LOGIC",
+    "file": "/workspace/tests/test_list_utils.py",
+    "line": 27,
+    "message": "assert [] == [1, 2, 3, 4]\n  \n  Right contains 4 more items, first extra item: 1\n  Use -v to get more diff",
+    "source": "pytest",
+    "code": ""
+  },
+  {
+    "type": "LOGIC",
+    "file": "/workspace/tests/test_list_utils.py",
+    "line": 32,
+    "message": "assert [] == [1, 2, 3]\n  \n  Right contains 3 more items, first extra item: 1\n  Use -v to get more diff",
+    "source": "pytest",
+    "code": ""
+  },
+  {
+    "type": "LOGIC",
+    "file": "/workspace/tests/test_list_utils.py",
+    "line": 42,
+    "message": "assert [[1, 2], [2, ..., [4, 5], [5]] == [[1, 2], [3, 4], [5]]\n  \n  At index 1 diff: [2, 3] != [3, 4]\n  Left contains 2 more items, first extra item: [4, 5]\n  Use -v to get more diff",
+    "source": "pytest",
+    "code": ""
+  },
+  {
+    "type": "LOGIC",
+    "file": "/workspace/tests/test_list_utils.py",
+    "line": 47,
+    "message": "assert [[1, 2], [2]] == [[1, 2]]\n  \n  Left contains one more item: [2]\n  Use -v to get more diff",
+    "source": "pytest",
+    "code": ""
+  },
+  {
+    "type": "LOGIC",
+    "file": "/workspace/tests/test_list_utils.py",
+    "line": 52,
+    "message": "assert [6, 5, 4, 3, 2, 1] == [1, 2, 3, 4, 5, 6]\n  \n  At index 0 diff: 6 != 1\n  Use -v to get more diff",
+    "source": "pytest",
+    "code": ""
+  },
+  {
+    "type": "LOGIC",
+    "file": "/workspace/tests/test_list_utils.py",
+    "line": 57,
+    "message": "assert [3, 2, 1] == [1, 2, 3]\n  \n  At index 0 diff: 3 != 1\n  Use -v to get more diff",
+    "source": "pytest",
+    "code": ""
+  },
+  {
+    "type": "LOGIC",
+    "file": "/workspace/tests/test_math_utils.py",
+    "line": 12,
+    "message": "assert -1 == 5\n +  where -1 = add(2, 3)",
+    "source": "pytest",
+    "code": ""
+  },
+  {
+    "type": "LOGIC",
+    "file": "/workspace/tests/test_math_utils.py",
+    "line": 17,
+    "message": "assert 1 == -3\n +  where 1 = add(-1, -2)",
+    "source": "pytest",
+    "code": ""
+  },
+  {
+    "type": "LOGIC",
+    "file": "/workspace/tests/test_math_utils.py",
+    "line": 22,
+    "message": "assert 13 == 7\n +  where 13 = subtract(10, 3)",
+    "source": "pytest",
+    "code": ""
+  },
+  {
+    "type": "LINTING",
+    "file": "/workspace/tests/test_math_utils.py",
+    "line": 38,
+    "message": "Local variable `result` is assigned to but never used",
+    "source": "ruff",
+    "code": "F841"
+  },
+  {
+    "type": "LOGIC",
+    "file": "/workspace/tests/test_math_utils.py",
+    "line": 46,
+    "message": "assert 0 == 8\n +  where 0 = power(2, 3)",
+    "source": "pytest",
+    "code": ""
+  },
+  {
+    "type": "LOGIC",
+    "file": "/workspace/tests/test_math_utils.py",
+    "line": 51,
+    "message": "assert 0 == 1\n +  where 0 = power(5, 0)",
+    "source": "pytest",
+    "code": ""
+  },
+  {
+    "type": "LOGIC",
+    "file": "/workspace/tests/test_string_utils.py",
+    "line": 12,
+    "message": "AssertionError: assert 'hello' == 'olleh'\n  \n  - olleh\n  + hello",
+    "source": "pytest",
+    "code": ""
+  },
+  {
+    "type": "LOGIC",
+    "file": "/workspace/tests/test_string_utils.py",
+    "line": 22,
+    "message": "AssertionError: assert 'hello world' == 'Hello World'\n  \n  - Hello World\n  ? ^     ^\n  + hello world\n  ? ^     ^",
+    "source": "pytest",
+    "code": ""
+  },
+  {
+    "type": "LINTING",
+    "file": "/workspace/tests/test_string_utils.py",
+    "line": 37,
+    "message": "Avoid equality comparisons to `True`; use `if is_palindrome(\"racecar\"):` for truth checks",
+    "source": "ruff",
+    "code": "E712"
+  },
+  {
+    "type": "LINTING",
+    "file": "/workspace/tests/test_string_utils.py",
+    "line": 42,
+    "message": "Avoid equality comparisons to `False`; use `if not is_palindrome(\"hello\"):` for false checks",
+    "source": "ruff",
+    "code": "E712"
+  },
+  {
+    "type": "LOGIC",
+    "file": "/workspace/tests/test_string_utils.py",
+    "line": 42,
+    "message": "AssertionError: assert True == False\n +  where True = is_palindrome('hello')",
+    "source": "pytest",
+    "code": ""
+  },
+  {
+    "type": "LOGIC",
+    "file": "/workspace/tests/test_string_utils.py",
+    "line": 47,
+    "message": "AssertionError: assert 'Hello' == 'Hello...'\n  \n  - Hello...\n  ?      ---\n  + Hello",
+    "source": "pytest",
+    "code": ""
+  }
+]

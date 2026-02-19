@@ -1,8 +1,5 @@
 # Math utilities module — contains intentional bugs for RIFT 2026 testing
 
-import os          # BUG: unused import (IMPORT error — F401)
-import json        # BUG: unused import (IMPORT error — F401)
-import sys         # BUG: unused import (IMPORT error — F401)
 
 
 def add(a, b):

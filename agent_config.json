@@ -1,0 +1,10 @@
+{
+  "repo_path": "C:\\Users\\Naresh Suthar\\vscode projects\\Rift\\backend\\tmp\\workspace\\c06e00b0-baab-49fa-bec1-a0a5c7f1b5b3",
+  "repo_url": "https://github.com/dineshsuthar123/rift-test-repo",
+  "team_name": "test131",
+  "leader_name": "test131",
+  "branch_name": "TEST131_TEST131_AI_Fix",
+  "max_iterations": 50,
+  "sandbox_image": "rift-sandbox:latest",
+  "sandbox_timeout": 120000
+}
