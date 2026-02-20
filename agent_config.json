@@ -1,0 +1,10 @@
+{
+  "repo_path": "/app/backend/tmp/workspace/41170bcb-d3ff-45ff-8e17-aae098ff7785",
+  "repo_url": "https://github.com/dineshsuthar123/rift-test-repo",
+  "team_name": "RIFT_2026",
+  "leader_name": "Dinesh",
+  "branch_name": "RIFT2026_DINESH_AI_Fix",
+  "max_iterations": 10,
+  "sandbox_image": "rift-sandbox:latest",
+  "sandbox_timeout": 120000
+}

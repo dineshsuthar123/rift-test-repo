@@ -1,7 +1,5 @@
 # String utilities — contains intentional bugs for RIFT 2026 testing
 
-import re          # BUG: unused import (IMPORT — F401)
-import datetime    # BUG: unused import (IMPORT — F401)
 
 
 def reverse_string(s):

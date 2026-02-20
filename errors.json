@@ -1,0 +1,162 @@
+[
+  {
+    "type": "LINTING",
+    "file": "tests/test_math_utils.py",
+    "line": 38,
+    "message": "F841 Local variable `result` is assigned to but never used",
+    "source": "ruff",
+    "code": "F841"
+  },
+  {
+    "type": "LINTING",
+    "file": "tests/test_string_utils.py",
+    "line": 37,
+    "message": "E712 Avoid equality comparisons to `True`; use `is_palindrome(\"racecar\"):` for truth checks",
+    "source": "ruff",
+    "code": "E712"
+  },
+  {
+    "type": "LINTING",
+    "file": "tests/test_string_utils.py",
+    "line": 42,
+    "message": "E712 Avoid equality comparisons to `False`; use `not is_palindrome(\"hello\"):` for false checks",
+    "source": "ruff",
+    "code": "E712"
+  },
+  {
+    "type": "LOGIC",
+    "file": "tests/test_list_utils.py",
+    "line": 1,
+    "message": "assert 1 == 9",
+    "source": "pytest",
+    "code": ""
+  },
+  {
+    "type": "LOGIC",
+    "file": "tests/test_list_utils.py",
+    "line": 1,
+    "message": "assert -5 == -1",
+    "source": "pytest",
+    "code": ""
+  },
+  {
+    "type": "LOGIC",
+    "file": "tests/test_list_utils.py",
+    "line": 1,
+    "message": "AssertionError: ass...",
+    "source": "pytest",
+    "code": ""
+  },
+  {
+    "type": "LOGIC",
+    "file": "tests/test_list_utils.py",
+    "line": 1,
+    "message": "AssertionE...",
+    "source": "pytest",
+    "code": ""
+  },
+  {
+    "type": "LOGIC",
+    "file": "tests/test_list_utils.py",
+    "line": 1,
+    "message": "AssertionError: assert [[1...",
+    "source": "pytest",
+    "code": ""
+  },
+  {
+    "type": "LOGIC",
+    "file": "tests/test_list_utils.py",
+    "line": 1,
+    "message": "AssertionError: assert [...",
+    "source": "pytest",
+    "code": ""
+  },
+  {
+    "type": "LOGIC",
+    "file": "tests/test_list_utils.py",
+    "line": 1,
+    "message": "AssertionError: assert [...",
+    "source": "pytest",
+    "code": ""
+  },
+  {
+    "type": "LOGIC",
+    "file": "tests/test_list_utils.py",
+    "line": 1,
+    "message": "AssertionError: as...",
+    "source": "pytest",
+    "code": ""
+  },
+  {
+    "type": "LOGIC",
+    "file": "tests/test_math_utils.py",
+    "line": 1,
+    "message": "assert -1 == 5",
+    "source": "pytest",
+    "code": ""
+  },
+  {
+    "type": "LOGIC",
+    "file": "tests/test_math_utils.py",
+    "line": 1,
+    "message": "assert 1 == -3",
+    "source": "pytest",
+    "code": ""
+  },
+  {
+    "type": "LOGIC",
+    "file": "tests/test_math_utils.py",
+    "line": 1,
+    "message": "assert 13 == 7",
+    "source": "pytest",
+    "code": ""
+  },
+  {
+    "type": "LOGIC",
+    "file": "tests/test_math_utils.py",
+    "line": 1,
+    "message": "assert 0 == 8",
+    "source": "pytest",
+    "code": ""
+  },
+  {
+    "type": "LOGIC",
+    "file": "tests/test_math_utils.py",
+    "line": 1,
+    "message": "assert 0 == 1",
+    "source": "pytest",
+    "code": ""
+  },
+  {
+    "type": "LOGIC",
+    "file": "tests/test_string_utils.py",
+    "line": 1,
+    "message": "AssertionError: asse...",
+    "source": "pytest",
+    "code": ""
+  },
+  {
+    "type": "LOGIC",
+    "file": "tests/test_string_utils.py",
+    "line": 1,
+    "message": "AssertionError: as...",
+    "source": "pytest",
+    "code": ""
+  },
+  {
+    "type": "LOGIC",
+    "file": "tests/test_string_utils.py",
+    "line": 1,
+    "message": "AssertionError:...",
+    "source": "pytest",
+    "code": ""
+  },
+  {
+    "type": "LOGIC",
+    "file": "tests/test_string_utils.py",
+    "line": 1,
+    "message": "AssertionError: assert 'He...",
+    "source": "pytest",
+    "code": ""
+  }
+]

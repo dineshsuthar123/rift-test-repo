@@ -1,6 +1,5 @@
 # List utilities — contains intentional bugs for RIFT 2026 testing
 
-import collections    # BUG: unused import (IMPORT — F401)
 from typing import List
 
 
